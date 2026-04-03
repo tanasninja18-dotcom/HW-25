@@ -1,0 +1,31 @@
+.container {
+  position: relative;
+  height: 400px;
+}
+
+.box {
+  width: 150px;
+  height: 150px;
+  position: absolute; 
+}
+
+.red {
+  background-color: #ff8a8a;
+  top: 50px;
+  left: 50px;
+  z-index: 1; 
+}
+
+.blue {
+  background-color: #8a8aff;
+  top: 120px;
+  left: 120px;
+  z-index: 2; 
+}
+
+.green {
+  background-color: #50fa9d;
+  top: 190px;
+  left: 190px;
+  z-index: 1;
+}
